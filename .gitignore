@@ -1,0 +1,12 @@
+node_modules/
+.env
+.DS_Store
+npm-debug.log*
+.env
+.env.*
+node_modules/
+USUARIOS_Y_CONTRASENAS_30.csv
+*.log
+*.backup
+*.dump
+.DS_Store
